@@ -1,0 +1,4 @@
+interface:
+  display_name: "JobFit"
+  short_description: "根据JD与最新版简历评估岗位能力匹配并生成针对性求职打招呼语"
+  default_prompt: "使用 $jobfit 处理这份JD，固定输出匹配结论、评分依据、招聘条件提醒、打招呼语和简历或项目建议。"
